@@ -1,0 +1,60 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    background: #333;
+}
+
+.battery-icon{
+    border: 5px solid #fff;
+    border-radius: 10px;
+    height: 60px;
+    width: 200px;
+    position: relative;
+}
+
+.battery-icon::after{
+    content: '';
+    position: absolute;
+    background: #fff;
+    border-radius: 5px;
+    height: 30px;
+    width: 15px;
+    right: -15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.battery-icon::before{
+    content: '';
+    position: absolute;
+    background-color: #c8f86b;
+    border-radius: 5px;
+    height: 52px;
+    width: 40%;
+    left: 4px;
+    top: 4px;
+    animation: animate 3s linear infinite;
+}
+
+@keyframes animate
+{
+    0%
+    {
+        width: 50%;
+    }
+    50%
+    {
+        width: 70%;
+    }
+    100%
+    {
+        width: 90%;
+    }
+}

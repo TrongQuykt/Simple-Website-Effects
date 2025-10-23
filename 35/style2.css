@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    background: #000;
+    min-height: 100vh;
+}
+
+.icon1{
+    font-size: 10em;
+    text-shadow: 0 0 15px;
+    animation: animate1 2s infinite linear;
+}
+
+.icon2{
+    font-size: 10em;
+    text-shadow: 0 0 15px;
+    animation: animate2 1s infinite linear;
+}
+
+@keyframes animate1
+{
+    0%,100%
+    {
+        color: #fb0094;
+    }
+    25%
+    {
+        color: #00ff00;
+    }
+    500%
+    {
+        color: #ffff00;
+    }
+    75%
+    {
+        color: #0000ff;
+    }
+}
+@keyframes animate2
+{
+    0%,100%
+    {
+        color: #fb0094;
+    }
+    25%
+    {
+        color: #00ff00;
+    }
+    500%
+    {
+        color: #ffff00;
+    }
+    75%
+    {
+        color: #0000ff;
+    }
+}

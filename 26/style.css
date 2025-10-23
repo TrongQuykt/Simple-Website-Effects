@@ -1,0 +1,43 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    display: flex;
+    background: #333;
+}
+
+.icon i{
+    font-size: 350px;
+    text-shadow: 0 0 15px;
+    animation: animate 3s infinite linear;
+}
+
+@keyframes animate{
+    0%,100%
+    {
+        color: deeppink;
+    }
+
+    25%
+    {
+        color: deepskyblue;
+    }
+
+    50%
+    {
+        color: lawngreen;
+    }
+
+    75%
+    {
+        color: yellow;
+    }
+}
+

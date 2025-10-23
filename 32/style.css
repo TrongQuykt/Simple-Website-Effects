@@ -1,0 +1,38 @@
+body{
+    background: linear-gradient(
+        45deg, #833ab4,
+        #fd1d1d, #fcb045
+    );
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background-size: 400% 400%;
+    animation: animate 10s infinite ease-in-out;
+}
+/* body{
+    background: linear-gradient(
+        45deg, #833ab4,
+        #fd1d1d, #fcb045
+    );
+    background-size: 400% 400%;
+    margin: 0;
+    padding: 0;
+    animation: animate 10s infinite ease-in-out;
+} */
+
+
+@keyframes animate
+{
+    0%
+    {
+        background-position: 0 50%;
+    }
+    50%
+    {
+        background-position: 100% 50%;
+    }
+    100%
+    {
+        background-position: 0 50%;
+    }
+}
